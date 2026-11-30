@@ -99,15 +99,20 @@ ditambahkan manual + push via `gh auth git-credential` — berhasil.
   (deviasi terakhir −0,057%).
 
 ### Yang masih menunggu
-1. **Trade nyata pertama agen** — belum ada (cek terakhir siklus 03:46 WIB:
-   sentimen bearish −4,3 + momentum netral −0,09% → HOLD). Kondisi 30 Nov pagi:
-   sentimen bearish + momentum bearish/netral → agen benar diam di mUSDT.
-   Headline negatif pemicu (exploit −4, WLFI −3) akan keluar dari 20-terbaru
-   dalam beberapa jam seiring rotasi berita; loop terus jalan tiap 5 menit.
+1. **Trade nyata pertama agen** — belum ada (cek terakhir siklus 03:51 WIB:
+   sentimen bearish −4,3 + momentum netral 0,00% → HOLD; tiga siklus
+   berturut-turut agregat sentimen stabil −4,3). Kondisi 30 Nov pagi: sentimen
+   bearish + momentum bearish/netral → agen benar diam di mUSDT. Trade pertama
+   butuh penjajaran bullish; dua headline negatif pemicu (exploit −4, WLFI −3)
+   baru keluar dari 20-terbaru setelah rotasi berita beberapa jam (arus berita
+   malam UTC sepi) — perkiraan siang/sore ini. Loop terus jalan tiap 5 menit.
    **Tidak ada ambang yang dilonggarkan untuk memaksa trade** — trade harus
    dari sinyal asli (headline nyata + harga oracle nyata + swap on-chain nyata).
    Verifikasi 03:50 WIB: repo PUBLIC, ketiga proses hidup (agen 4499, UI 4703,
    market-maker 4803), dashboard 200, agentAlive true, oracle $0,080151.
+   **Cara deteksi trade pertama:** `grep -c "POSISI DIBUKA"
+   ~/workspace/hsk-thesis/logs/thesis-agent.log` (>0) atau cek
+   `agent/state.json` (positions/trades > 0).
 2. **Video demo (2–3 menit)** — direkam begitu trade pertama ada
    (`TX_HASH=<hash> bash video/record-demo.sh`).
 3. **Upload YouTube (langkah USER)** — login Google, upload Unlisted.
