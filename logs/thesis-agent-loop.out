@@ -1,0 +1,16 @@
+[2026-11-30T03:36:07.740Z] Thesis agent mulai | wallet 0xb17EA6c92F8D1b9Af4Dbe45d0c583f3770Ed0cf9 | AMM 0x8e7Ea7823028b4350a80a908ce8BfE4b8E58e4df
+[2026-11-30T03:36:07.743Z] Config: ambang sentimen ±3, momentum ±0.15%/15 mnt, base 500 wHSK, SL 4%, maxPos 3, CB harian -200 mUSDT
+[2026-11-30T03:36:07.744Z] --- siklus Thesis ---
+[2026-11-30T03:36:08.400Z] RSS CoinTelegraph: 30 headline
+[2026-11-30T03:36:08.424Z] Oracle: HSK = $0.080162 (CoinGecko)
+[2026-11-30T03:36:08.892Z] RSS Decrypt: 36 headline
+[2026-11-30T03:36:09.326Z] RSS The Block: 20 headline
+[2026-11-30T03:36:09.335Z] Sentimen agregat -4.3 (bearish, 20 headline, 2 segar) | Momentum neutral (-0.05% vs $0.080202 (1 mnt lalu))
+[2026-11-30T03:36:09.336Z]   headline [-4.0] Pots Money IBS exploit drains $5.71M in USDT on BNB Chain (CoinTelegraph)
+[2026-11-30T03:36:09.336Z]   headline [-3.0] WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO (The Block)
+[2026-11-30T03:36:09.336Z]   headline [+2.0] Binance plans Asia hub in Bhutan, receives preliminary approval (CoinTelegraph)
+[2026-11-30T03:36:09.336Z]   headline [-1.3] Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November (Decrypt)
+[2026-11-30T03:36:09.336Z]   headline [+1.0] Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest (CoinTelegraph)
+[2026-11-30T03:36:09.913Z] Pool: 100000.0 wHSK / 8000.0 mUSDT | harga pool 0.08 | oracle 0.080162
+[2026-11-30T03:36:09.914Z] Keputusan: HOLD — sentimen bearish vs momentum neutral tidak searah
+[2026-11-30T03:36:09.914Z] Tidur 300 dtk...

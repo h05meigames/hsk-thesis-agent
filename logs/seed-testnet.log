@@ -1,0 +1,10 @@
+Seed 100000.0 wHSK + 8000.0 mUSDT ke AMM 0x8e7Ea7823028b4350a80a908ce8BfE4b8E58e4df
+Harga awal pool: 0.08 mUSDT/wHSK
+Approve wHSK OK (tx 0x7e4a4c6ff599469b029fd8995eba1ab1043fe6c96bcbf70ec61134619994e629)
+Approve mUSDT OK (tx 0x5aa13d6b438aa78d3c40094e4555ae3531ba8a3adc717ac2b3ff181ea4b8ebda)
+addLiquidity tx kirim: 0xbf355f4e7c4be0077e6e6b12f2bc70d5ae48970a12514e6d9e2a5acfbf1bb215
+addLiquidity OK (block 36411421, gas 200925)
+Reserves: 100000.0 wHSK / 8000.0 mUSDT
+Harga spot pool: 0.08 mUSDT/wHSK
+LP shares wallet: 28284.271247461900975033
+Seed info tersimpan di contracts/seed.json

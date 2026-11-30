@@ -1,0 +1,27 @@
+RPC: https://testnet.hsk.xyz chainId=133
+Deployer: 0xb17EA6c92F8D1b9Af4Dbe45d0c583f3770Ed0cf9
+Saldo HSK: 0.1
+
+Deploy wHSK (MockERC20)...
+  tx kirim: 0xe91cecadccf2b1cf73f9ca9998ff57a82643b1a6590286c9cb4fc64ba94ad1df
+  OK wHSK di 0xBFF78c75b5c2211263e174450793886d87df7115 (block 36411387, gas 510154)
+
+Deploy mUSDT (MockERC20)...
+  tx kirim: 0xba0af0e894c9394151ae66891bc531d3e35b579bcee5abed4dea906f3e67b5fa
+  OK mUSDT di 0x71048b7Bfc37129Ee16c2F1e7086eA65fcB5CaeD (block 36411391, gas 510058)
+Mint 1.000.000 wHSK ke deployer, tx 0x8493c8ba6cf70af440bad9fb160dad838f20751c6c305594cd9b65aa3a1a90c8
+Mint 1.000.000 mUSDT ke deployer, tx 0x984980f4404925b9d1fe868f48634fa460a1066507b80abd1daa1fc1c55e5cc4
+
+Deploy ThesisAMM (ThesisAMM)...
+  tx kirim: 0xffa828bdd4d629e614c5518eb650067e5382817ea8b36111844a3f40eb5ac615
+  OK ThesisAMM di 0x8e7Ea7823028b4350a80a908ce8BfE4b8E58e4df (block 36411401, gas 996066)
+
+Deploy PriceFeed (PriceFeed)...
+  tx kirim: 0x391e67e4a69c05645ab9dbb12ede19246e3f9b885da51b8f7b7f3e4c528d2b18
+  OK PriceFeed di 0xeE0b0b03A88a1e3802de1de617385aF1C8664329 (block 36411405, gas 296165)
+
+Deployments tersimpan di /home/hatch/workspace/hsk-thesis/contracts/deployments.json
+  wHSK: 0xBFF78c75b5c2211263e174450793886d87df7115 (tx 0xe91cecadccf2b1cf73f9ca9998ff57a82643b1a6590286c9cb4fc64ba94ad1df)
+  mUSDT: 0x71048b7Bfc37129Ee16c2F1e7086eA65fcB5CaeD (tx 0xba0af0e894c9394151ae66891bc531d3e35b579bcee5abed4dea906f3e67b5fa)
+  ThesisAMM: 0x8e7Ea7823028b4350a80a908ce8BfE4b8E58e4df (tx 0xffa828bdd4d629e614c5518eb650067e5382817ea8b36111844a3f40eb5ac615)
+  PriceFeed: 0xeE0b0b03A88a1e3802de1de617385aF1C8664329 (tx 0x391e67e4a69c05645ab9dbb12ede19246e3f9b885da51b8f7b7f3e4c528d2b18)

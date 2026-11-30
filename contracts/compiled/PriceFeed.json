@@ -1,0 +1,150 @@
+{
+  "contractName": "PriceFeed",
+  "sourceFile": "PriceFeed.sol",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "_owner",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "_initialPrice",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "previousOwner",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "newOwner",
+          "type": "address"
+        }
+      ],
+      "name": "OwnershipTransferred",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "price",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "updatedAt",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "updater",
+          "type": "address"
+        }
+      ],
+      "name": "PriceUpdated",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "getPrice",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "_price",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "_updatedAt",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "owner",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "price",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "newOwner",
+          "type": "address"
+        }
+      ],
+      "name": "transferOwnership",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "_price",
+          "type": "uint256"
+        }
+      ],
+      "name": "updatePrice",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "updatedAt",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x608060405234801561000f575f5ffd5b5060405161042238038061042283398101604081905261002e916100cc565b6001600160a01b0382166100755760405162461bcd60e51b815260206004820152600a6024820152693d32b9379037bbb732b960b11b604482015260640160405180910390fd5b5f80546001600160a01b0319166001600160a01b0384161781556001829055426002819055604051339284917f378b09391f49d01e482ba75312341912ad0652cb8aa8799b6b33b624bd65d9f29190a45050610103565b5f5f604083850312156100dd575f5ffd5b82516001600160a01b03811681146100f3575f5ffd5b6020939093015192949293505050565b610312806101105f395ff3fe608060405234801561000f575f5ffd5b5060043610610060575f3560e01c80637519ab50146100645780638d6cc56d146100805780638da5cb5b1461009557806398d5fdca146100bf578063a035b1fe146100da578063f2fde38b146100e3575b5f5ffd5b61006d60025481565b6040519081526020015b60405180910390f35b61009361008e366004610298565b6100f6565b005b5f546100a7906001600160a01b031681565b6040516001600160a01b039091168152602001610077565b60015460025460408051928352602083019190915201610077565b61006d60015481565b6100936100f13660046102af565b6101b7565b5f546001600160a01b031633146101405760405162461bcd60e51b81526020600482015260096024820152683737ba1037bbb732b960b91b60448201526064015b60405180910390fd5b5f811161017c5760405162461bcd60e51b815260206004820152600a6024820152697a65726f20707269636560b01b6044820152606401610137565b600181905542600281905560405133919083907f378b09391f49d01e482ba75312341912ad0652cb8aa8799b6b33b624bd65d9f2905f90a450565b5f546001600160a01b031633146101fc5760405162461bcd60e51b81526020600482015260096024820152683737ba1037bbb732b960b91b6044820152606401610137565b6001600160a01b03811661023f5760405162461bcd60e51b815260206004820152600a6024820152693d32b9379037bbb732b960b11b6044820152606401610137565b5f80546040516001600160a01b03808516939216917f8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e091a35f80546001600160a01b0319166001600160a01b0392909216919091179055565b5f602082840312156102a8575f5ffd5b5035919050565b5f602082840312156102bf575f5ffd5b81356001600160a01b03811681146102d5575f5ffd5b939250505056fea26469706673582212205d810efd8dc8976f4d2720372d4455d2f96bb68e20ae2230aaa8b783df3e5d1e64736f6c63430008270033"
+}

@@ -1,0 +1,11 @@
+[2026-11-30T03:31:42.112Z] Market-maker Thesis mulai | wallet 0xb17EA6c92F8D1b9Af4Dbe45d0c583f3770Ed0cf9 | RPC https://testnet.hsk.xyz | interval 60000ms | ambang deviasi 1.0%
+[2026-11-30T03:31:42.112Z] Kontrak: AMM 0x8e7Ea7823028b4350a80a908ce8BfE4b8E58e4df | PriceFeed 0xeE0b0b03A88a1e3802de1de617385aF1C8664329 | wHSK 0xBFF78c75b5c2211263e174450793886d87df7115 | mUSDT 0x71048b7Bfc37129Ee16c2F1e7086eA65fcB5CaeD
+[2026-11-30T03:31:42.390Z] Saldo HSK wallet: 0.097252543719876208
+[2026-11-30T03:31:42.398Z] --- siklus market-maker ---
+[2026-11-30T03:31:43.061Z] Oracle: HSK = $0.08016 (CoinGecko id: hashkey-ecopoints)
+[2026-11-30T03:31:45.282Z] PriceFeed.updatePrice(0.08016) tx 0xe164daea6a33851a3db5c34ad122589dd4602eccc2796926bca166e1e882a2c6 (sebelumnya 0.08, berubah 0.200%)
+[2026-11-30T03:31:50.315Z]   -> PriceFeed terkonfirmasi block 36411426
+[2026-11-30T03:31:50.814Z] Pool: 100000.0 wHSK / 8000.0 mUSDT | harga pool 0.08 mUSDT/wHSK | oracle 0.08016
+[2026-11-30T03:31:50.814Z] Deviasi pool vs oracle: -0.200% (ambang 1.0%)
+[2026-11-30T03:31:50.815Z] Deviasi dalam ambang — tidak ada swap penyeimbang.
+[2026-11-30T03:31:50.815Z] Mode --once selesai.

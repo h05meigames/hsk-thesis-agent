@@ -1,0 +1,6 @@
+wallet.json
+node_modules/
+agent/state.json
+agent/state.json.tmp
+*.tmp
+.DS_Store

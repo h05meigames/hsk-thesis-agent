@@ -1,0 +1,93 @@
+[2026-11-29T18:03:01.762Z] Market-maker Thesis mulai | wallet 0xb17EA6c92F8D1b9Af4Dbe45d0c583f3770Ed0cf9 | RPC http://127.0.0.1:8545 | interval 10000ms | ambang deviasi 1.0%
+[2026-11-29T18:03:01.763Z] Kontrak: AMM 0x8e7Ea7823028b4350a80a908ce8BfE4b8E58e4df | PriceFeed 0xeE0b0b03A88a1e3802de1de617385aF1C8664329 | wHSK 0xBFF78c75b5c2211263e174450793886d87df7115 | mUSDT 0x71048b7Bfc37129Ee16c2F1e7086eA65fcB5CaeD
+[2026-11-29T18:03:01.780Z] Saldo HSK wallet: 9.995615906603464149
+[2026-11-29T18:03:01.785Z] --- siklus market-maker ---
+[2026-11-29T18:03:02.437Z] Oracle: HSK = $0.080455 (CoinGecko id: hashkey-ecopoints)
+[2026-11-29T18:03:02.458Z] PriceFeed tidak di-update (harga on-chain 0.080455 sudah akurat, gerak 0.0000%)
+[2026-11-29T18:03:02.488Z] Pool: 102000.0 wHSK / 9804.49830382179343883 mUSDT | harga pool 0.09612253239040974 mUSDT/wHSK | oracle 0.080455
+[2026-11-29T18:03:02.488Z] Deviasi pool vs oracle: 19.474% (ambang 1.0%)
+[2026-11-29T18:03:02.520Z] Rebalance: JUAL wHSK -> mUSDT | amountIn 2040.000000 | expectedOut 191.679604857350982577 | minOut 190.721206833064227664 | target harga 0.087941
+[2026-11-29T18:03:02.628Z]   swap tx 0x1b981fd293bca2401c69977c6ed0f65128aa048c994c836e926504151157103c
+[2026-11-29T18:03:02.670Z]   -> Swap terkonfirmasi block 14. Harga pool sesudah: 0.0923954123314537 (deviasi baru 14.841%)
+[2026-11-29T18:03:02.671Z] Tidur 10 dtk...
+[2026-11-29T18:03:12.674Z] --- siklus market-maker ---
+[2026-11-29T18:03:13.127Z] Oracle: HSK = $0.080455 (CoinGecko id: hashkey-ecopoints)
+[2026-11-29T18:03:13.142Z] PriceFeed tidak di-update (harga on-chain 0.080455 sudah akurat, gerak 0.0000%)
+[2026-11-29T18:03:13.168Z] Pool: 104040.0 wHSK / 9612.818698964442456253 mUSDT | harga pool 0.0923954123314537 mUSDT/wHSK | oracle 0.080455
+[2026-11-29T18:03:13.168Z] Deviasi pool vs oracle: 14.841% (ambang 1.0%)
+[2026-11-29T18:03:13.194Z] Rebalance: JUAL wHSK -> mUSDT | amountIn 2080.800000 | expectedOut 187.932236070112946846 | minOut 186.992574889762382111 | target harga 0.086219
+[2026-11-29T18:03:13.289Z]   swap tx 0x1175b9725583505be6ffab34f08c3391b47324d949b0a31a5ef955c394f7ed8b
+[2026-11-29T18:03:13.327Z]   -> Swap terkonfirmasi block 15. Harga pool sesudah: 0.08881281014555421 (deviasi baru 10.388%)
+[2026-11-29T18:03:13.327Z] Tidur 10 dtk...
+[2026-11-29T18:03:23.332Z] --- siklus market-maker ---
+[2026-11-29T18:03:23.767Z] Oracle: HSK = $0.080455 (CoinGecko id: hashkey-ecopoints)
+[2026-11-29T18:03:23.783Z] PriceFeed tidak di-update (harga on-chain 0.080455 sudah akurat, gerak 0.0000%)
+[2026-11-29T18:03:23.811Z] Pool: 106120.800000000000181899 wHSK / 9424.886462894329509407 mUSDT | harga pool 0.08881281014555421 mUSDT/wHSK | oracle 0.080455
+[2026-11-29T18:03:23.811Z] Deviasi pool vs oracle: 10.388% (ambang 1.0%)
+[2026-11-29T18:03:23.841Z] Rebalance: JUAL wHSK -> mUSDT | amountIn 2122.416000 | expectedOut 184.258128978285923319 | minOut 183.336838333394493702 | target harga 0.084531
+[2026-11-29T18:03:23.957Z]   swap tx 0xe1a5e9e6478b61e1c0125cca2e8312288e082226a404ca68ef4e9222cc4721f4
+[2026-11-29T18:03:23.995Z]   -> Swap terkonfirmasi block 16. Harga pool sesudah: 0.08536912219899345 (deviasi baru 6.108%)
+[2026-11-29T18:03:23.995Z] Tidur 10 dtk...
+[2026-11-29T18:03:34.000Z] --- siklus market-maker ---
+[2026-11-29T18:03:34.466Z] Oracle: HSK = $0.080455 (CoinGecko id: hashkey-ecopoints)
+[2026-11-29T18:03:34.483Z] PriceFeed tidak di-update (harga on-chain 0.080455 sudah akurat, gerak 0.0000%)
+[2026-11-29T18:03:34.518Z] Pool: 108243.216000000000349246 wHSK / 9240.628333916043586088 mUSDT | harga pool 0.08536912219899345 mUSDT/wHSK | oracle 0.080455
+[2026-11-29T18:03:34.518Z] Deviasi pool vs oracle: 6.108% (ambang 1.0%)
+[2026-11-29T18:03:34.555Z] Rebalance: JUAL wHSK -> mUSDT | amountIn 1621.150770 | expectedOut 135.951009565536013975 | minOut 135.271254517708333905 | target harga 0.082876
+[2026-11-29T18:03:34.657Z]   swap tx 0x6d5f290dd8b885e49572f83a44d1e3a2af6178f90028a7af4b189506313fb4a5
+[2026-11-29T18:03:34.694Z]   -> Swap terkonfirmasi block 17. Harga pool sesudah: 0.08287197743910345 (deviasi baru 3.004%)
+[2026-11-29T18:03:34.694Z] Tidur 10 dtk...
+[2026-11-29T18:03:44.696Z] --- siklus market-maker ---
+[2026-11-29T18:03:45.135Z] Oracle: HSK = $0.080455 (CoinGecko id: hashkey-ecopoints)
+[2026-11-29T18:03:45.150Z] PriceFeed tidak di-update (harga on-chain 0.080455 sudah akurat, gerak 0.0000%)
+[2026-11-29T18:03:45.174Z] Pool: 109864.366770309884714152 wHSK / 9104.677324350507572113 mUSDT | harga pool 0.08287197743910345 mUSDT/wHSK | oracle 0.080455
+[2026-11-29T18:03:45.174Z] Deviasi pool vs oracle: 3.004% (ambang 1.0%)
+[2026-11-29T18:03:45.201Z] Rebalance: JUAL wHSK -> mUSDT | amountIn 818.438223 | expectedOut 67.123577955747389554 | minOut 66.787960065968652606 | target harga 0.081655
+[2026-11-29T18:03:45.290Z]   swap tx 0x2edb3814cbb634092acfd7e5bf4c26e559cca3a4d40b535d7a5684838555f779
+[2026-11-29T18:03:45.328Z]   -> Swap terkonfirmasi block 18. Harga pool sesudah: 0.08165273501123893 (deviasi baru 1.489%)
+[2026-11-29T18:03:45.328Z] Tidur 10 dtk...
+[2026-11-29T18:03:55.333Z] --- siklus market-maker ---
+[2026-11-29T18:03:55.734Z] Oracle: HSK = $0.080455 (CoinGecko id: hashkey-ecopoints)
+[2026-11-29T18:03:55.748Z] PriceFeed tidak di-update (harga on-chain 0.080455 sudah akurat, gerak 0.0000%)
+[2026-11-29T18:03:55.773Z] Pool: 110682.804993008545125122 wHSK / 9037.553746394760182559 mUSDT | harga pool 0.08165273501123893 mUSDT/wHSK | oracle 0.080455
+[2026-11-29T18:03:55.773Z] Deviasi pool vs oracle: 1.489% (ambang 1.0%)
+[2026-11-29T18:03:55.798Z] Rebalance: JUAL wHSK -> mUSDT | amountIn 410.886972 | expectedOut 33.326050034965517767 | minOut 33.159419784790690178 | target harga 0.081052
+[2026-11-29T18:03:55.891Z]   swap tx 0xd47ab3087ba0b561887e15fc8043d43b06ac6bfa57673ab7b280952fa2bb44f2
+[2026-11-29T18:03:55.929Z]   -> Swap terkonfirmasi block 19. Harga pool sesudah: 0.08105075578157109 (deviasi baru 0.740%)
+[2026-11-29T18:03:55.930Z] Tidur 10 dtk...
+[2026-11-29T18:04:05.935Z] --- siklus market-maker ---
+[2026-11-29T18:04:06.228Z] Oracle: HSK = $0.08051 (CoinGecko id: hashkey-ecopoints)
+[2026-11-29T18:04:06.332Z] PriceFeed.updatePrice(0.08051) tx 0xab73b6adac5268a6ead89f96329a7177539e72ae5dd5c0eb10fac65cf656df87 (sebelumnya 0.080455, berubah 0.068%)
+[2026-11-29T18:04:06.344Z]   -> PriceFeed terkonfirmasi block 20
+[2026-11-29T18:04:06.370Z] Pool: 111093.691965388572782559 wHSK / 9004.227696359794664792 mUSDT | harga pool 0.08105075578157109 mUSDT/wHSK | oracle 0.08051
+[2026-11-29T18:04:06.370Z] Deviasi pool vs oracle: 0.672% (ambang 1.0%)
+[2026-11-29T18:04:06.370Z] Deviasi dalam ambang — tidak ada swap penyeimbang.
+[2026-11-29T18:04:06.370Z] Tidur 10 dtk...
+[2026-11-29T18:04:16.372Z] --- siklus market-maker ---
+[2026-11-29T18:04:16.832Z] Oracle: HSK = $0.08051 (CoinGecko id: hashkey-ecopoints)
+[2026-11-29T18:04:16.846Z] PriceFeed tidak di-update (harga on-chain 0.08051 sudah akurat, gerak 0.0000%)
+[2026-11-29T18:04:16.870Z] Pool: 111093.691965388572782559 wHSK / 9004.227696359794664792 mUSDT | harga pool 0.08105075578157109 mUSDT/wHSK | oracle 0.08051
+[2026-11-29T18:04:16.870Z] Deviasi pool vs oracle: 0.672% (ambang 1.0%)
+[2026-11-29T18:04:16.870Z] Deviasi dalam ambang — tidak ada swap penyeimbang.
+[2026-11-29T18:04:16.870Z] Tidur 10 dtk...
+[2026-11-29T18:04:26.874Z] --- siklus market-maker ---
+[2026-11-29T18:04:27.311Z] Oracle: HSK = $0.08051 (CoinGecko id: hashkey-ecopoints)
+[2026-11-29T18:04:27.326Z] PriceFeed tidak di-update (harga on-chain 0.08051 sudah akurat, gerak 0.0000%)
+[2026-11-29T18:04:27.351Z] Pool: 111093.691965388572782559 wHSK / 9004.227696359794664792 mUSDT | harga pool 0.08105075578157109 mUSDT/wHSK | oracle 0.08051
+[2026-11-29T18:04:27.352Z] Deviasi pool vs oracle: 0.672% (ambang 1.0%)
+[2026-11-29T18:04:27.352Z] Deviasi dalam ambang — tidak ada swap penyeimbang.
+[2026-11-29T18:04:27.352Z] Tidur 10 dtk...
+[2026-11-29T18:04:37.357Z] --- siklus market-maker ---
+[2026-11-29T18:04:37.919Z] Oracle: HSK = $0.08051 (CoinGecko id: hashkey-ecopoints)
+[2026-11-29T18:04:37.933Z] PriceFeed tidak di-update (harga on-chain 0.08051 sudah akurat, gerak 0.0000%)
+[2026-11-29T18:04:37.958Z] Pool: 111093.691965388572782559 wHSK / 9004.227696359794664792 mUSDT | harga pool 0.08105075578157109 mUSDT/wHSK | oracle 0.08051
+[2026-11-29T18:04:37.958Z] Deviasi pool vs oracle: 0.672% (ambang 1.0%)
+[2026-11-29T18:04:37.958Z] Deviasi dalam ambang — tidak ada swap penyeimbang.
+[2026-11-29T18:04:37.958Z] Tidur 10 dtk...
+[2026-11-29T18:04:47.959Z] --- siklus market-maker ---
+[2026-11-29T18:04:48.349Z] Oracle: HSK = $0.08051 (CoinGecko id: hashkey-ecopoints)
+[2026-11-29T18:04:48.365Z] PriceFeed tidak di-update (harga on-chain 0.08051 sudah akurat, gerak 0.0000%)
+[2026-11-29T18:04:48.391Z] Pool: 111093.691965388572782559 wHSK / 9004.227696359794664792 mUSDT | harga pool 0.08105075578157109 mUSDT/wHSK | oracle 0.08051
+[2026-11-29T18:04:48.391Z] Deviasi pool vs oracle: 0.672% (ambang 1.0%)
+[2026-11-29T18:04:48.391Z] Deviasi dalam ambang — tidak ada swap penyeimbang.
+[2026-11-29T18:04:48.392Z] Tidur 10 dtk...

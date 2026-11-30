@@ -1,0 +1,15 @@
+{
+  "sentimentThreshold": 3,
+  "momentumThresholdPct": 0.15,
+  "momentumWindowMin": 15,
+  "baseSizeWHSK": 500,
+  "maxPositionWHSK": 2000,
+  "maxOpenPositions": 3,
+  "maxTotalExposureWHSK": 5000,
+  "stopLossPct": 0.04,
+  "targetVolPct": 2,
+  "dailyLossLimitUSDT": 200,
+  "cycleIntervalMs": 300000,
+  "maxHeadlines": 20,
+  "freshHours": 6
+}
