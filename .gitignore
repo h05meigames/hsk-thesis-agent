@@ -4,3 +4,9 @@ agent/state.json
 agent/state.json.tmp
 *.tmp
 .DS_Store
+video/test*.mp4
+video/frame*.png
+video/*.log
+video/thesis-demo*.mp4
+video/title.mp4
+video/endcard.mp4
