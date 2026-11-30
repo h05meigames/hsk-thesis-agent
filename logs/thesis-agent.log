@@ -61,3 +61,17 @@
 [2026-11-30T03:36:09.914Z] Keputusan: HOLD — sentimen bearish vs momentum neutral tidak searah
 [2026-11-30T03:36:09.914Z] Tidur 300 dtk...
 [2026-11-30T03:37:23.890Z] Oracle: HSK = $0.080053 (CoinGecko)
+[2026-11-30T03:41:09.918Z] --- siklus Thesis ---
+[2026-11-30T03:41:11.023Z] Oracle: HSK = $0.080046 (CoinGecko)
+[2026-11-30T03:41:11.183Z] RSS CoinTelegraph: 30 headline
+[2026-11-30T03:41:11.804Z] RSS Decrypt: 36 headline
+[2026-11-30T03:41:12.310Z] RSS The Block: 20 headline
+[2026-11-30T03:41:12.322Z] Sentimen agregat -4.3 (bearish, 20 headline, 2 segar) | Momentum bearish (-0.19% vs $0.080202 (6 mnt lalu))
+[2026-11-30T03:41:12.322Z]   headline [-4.0] Pots Money IBS exploit drains $5.71M in USDT on BNB Chain (CoinTelegraph)
+[2026-11-30T03:41:12.323Z]   headline [-3.0] WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO (The Block)
+[2026-11-30T03:41:12.323Z]   headline [+2.0] Binance plans Asia hub in Bhutan, receives preliminary approval (CoinTelegraph)
+[2026-11-30T03:41:12.323Z]   headline [-1.3] Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November (Decrypt)
+[2026-11-30T03:41:12.323Z]   headline [+1.0] Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest (CoinTelegraph)
+[2026-11-30T03:41:13.512Z] Pool: 100000.0 wHSK / 8000.0 mUSDT | harga pool 0.08 | oracle 0.080046
+[2026-11-30T03:41:13.513Z] Keputusan: HOLD — sinyal bearish tapi tidak ada posisi long untuk ditutup (tetap di mUSDT)
+[2026-11-30T03:41:13.530Z] Tidur 300 dtk...
